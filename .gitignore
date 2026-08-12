@@ -1,0 +1,15 @@
+.env
+data/raw/
+data/processed/
+dashboard/data/
+dashboard/powerbi_data.zip
+dashboard/topic_names_update.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+.claude/
+anaconda_projects/
